@@ -58,10 +58,10 @@ A comprehensive RESTful API for task management with user authentication, role-b
 
    The `.env` file is already configured:
    ```
+   MONGO_URI=your-mongoDB-url
    JWT_SECRET=your-secret-key-change-in-production
    JWT_EXPIRY=24h
    PORT=3000
-   NODE_ENV=development
    REDIS_URL=redis://localhost:6379 (optional)
    ```
 
@@ -71,7 +71,6 @@ A comprehensive RESTful API for task management with user authentication, role-b
    - `users` - User accounts and credentials
    - `tasks` - Task information
    - `teams` - Team/group organization
-   - `team_members` - Team membership junction table
    - `jwt_blacklist` - Invalidated tokens for logout
 
 ## Running the Application
